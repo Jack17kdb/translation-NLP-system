@@ -1,0 +1,5 @@
+outs:
+- md5: 1c7367a6c2fd43cc8f34979fa285bd70
+  size: 12497909
+  hash: md5
+  path: translation.csv
